@@ -1,4 +1,4 @@
-# Arima-PI
+# System prompt tester
 
 Минимальный Rust-CLI чат с локальной LLM (llama.cpp) со стримингом ответов.
 
@@ -13,7 +13,7 @@
 ## Структура проекта
 
 ```
-arima-pi/
+system-prompt-tester/
 ├── .env                  # секреты/конфиг (в .gitignore)
 ├── .env.example          # шаблон с комментариями
 ├── Cargo.toml
@@ -35,7 +35,7 @@ arima-pi/
 
 ```sh
 cargo build --release
-./target/release/arima-pi
+./target/release/system-prompt-tester
 ```
 
 ## Конфигурация (`.env`)
