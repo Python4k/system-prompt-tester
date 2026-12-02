@@ -12,20 +12,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "arima-pi"
-version = "0.1.0"
-dependencies = [
- "chrono",
- "ctrlc",
- "dotenv",
- "futures-util",
- "reqwest",
- "serde",
- "serde_json",
- "tokio",
-]
-
-[[package]]
 name = "atomic-waker"
 version = "1.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1161,6 +1147,20 @@ checksum = "8e1d1b10ced5ca923a1fcb8d03e96b8d3268065d724548c0211415ff6ac6bac4"
 dependencies = [
  "core-foundation-sys",
  "libc",
+]
+
+[[package]]
+name = "system-prompt-tester"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "ctrlc",
+ "dotenv",
+ "futures-util",
+ "reqwest",
+ "serde",
+ "serde_json",
+ "tokio",
 ]
 
 [[package]]
